@@ -1,1 +1,47 @@
-# ton618-app
+# TON 618, the app
+
+[Français](README.fr.md)
+
+Describe an idea. Your AI builds the Roblox game with your vault, then the app puts it in Studio and tests it.
+
+## Open
+- **Windows, installer**: [download the latest version](https://github.com/warpl/ton618-app/releases/latest), then open `TON618-Installateur-….exe`. No administrator rights needed. Your projects stay if you uninstall.
+- The app is not signed yet, so Windows may show “Windows protected your PC” (More info, then Run anyway).
+
+## Link
+1. Paste your TON 618 key and click “Open”. The vault downloads, opens and links on its own. No Obsidian needed, but you need [Python 3](https://www.python.org/downloads/).
+   - A key works in one place only. If it is already in Obsidian, use **Reset key** on Discord and paste the new one here.
+   - The key you paste is not kept, and no agent gets it.
+2. Install at least one AI and sign in: Claude Code, Codex, Gemini CLI or OpenCode. The app uses your own account and its limits.
+3. Click “Install the plugin”, then close and reopen Studio. Accept the connection to 127.0.0.1. **Do this step again after each app update.**
+
+## The tabs
+- **Agents**: your AI searches the vault first, then shows a plan. Untick a step, change the plan, or click “Build”. A small change is done right away. You can turn both off in Settings.
+- **Vault**: your note titles. Pick some to give to Claude.
+- **Assets**: 3D models, Blender models, screens, images, sounds, GIFs. Nothing goes into Studio without your OK.
+- **Map**: the systems of your game, read from the code.
+- **Test**: the game runs in Studio and the app says what passed or failed. Your agent can play too.
+- **Publish**: sends your place to Roblox. Always your click, never an agent’s.
+- **Stats**: players, Robux, play time, returns, ratings, and advice when a number shows it.
+- **Notes, Versions, Team, Settings**: top right. `Ctrl+K` goes anywhere.
+
+Keep a copy of your place before the first test.
+
+## Blender
+Optional. Install [Blender](https://www.blender.org/download/) (3.6 or newer) and the app finds it. It always runs in the background (`blender -b`): no window ever opens. Your AI’s scripts can only make shapes and colors. To enter Studio, a Blender model goes through Roblox first, so you need your Roblox key. No textures or animated moves yet.
+
+## What needs something from you
+All optional, in Settings. Keys are encrypted on your computer and no agent sees them.
+| For | You need |
+|---|---|
+| Publishing, putting models, images and sounds online | a Roblox Open Cloud key (assets read and write, places write) and your user or group number |
+| Seeing your stats | the same key, plus “universe-analytics” read |
+| Painted images | a Gemini key, paid to Google |
+| Realistic sounds and music | an ElevenLabs key, paid to ElevenLabs |
+| Announcing on Discord | your channel’s webhook address |
+| Dictation | one 208 MB download. Your voice stays on your computer |
+
+## Updates
+The app looks here for new versions. It downloads them quietly, checks them, and installs them only when you click.
+
+Not affiliated with Roblox, Anthropic, OpenAI, Google or Blender.

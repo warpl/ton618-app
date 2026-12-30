@@ -1,0 +1,59 @@
+# TON 618, l'application
+
+[English](README.md)
+
+Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'application le pose dans Studio et le teste.
+
+## Ouvrir
+- **Windows, installateur** : [télécharge la dernière version](https://github.com/warpl/ton618-app/releases/latest), puis ouvre `TON618-Installateur-….exe`. Il ne demande pas les droits d'administrateur et garde tes projets si tu désinstalles.
+- L'application n'est pas encore signée : Windows peut afficher « Windows a protégé votre ordinateur » (Informations complémentaires, puis Exécuter quand même).
+
+## Relier
+1. Colle ta clé TON 618 et clique « Ouvrir ». Le vault se télécharge, s'ouvre et se relie tout seul. Obsidian n'est pas nécessaire, mais il faut [Python 3](https://www.python.org/downloads/) : ton IA s'en sert pour lire le vault.
+   - Une clé ne sert qu'à un endroit. Si elle est déjà dans Obsidian, fais **Reset key** sur Discord et colle la nouvelle ici ; ou clique « Je l'ai déjà dans Obsidian ».
+   - La clé collée n'est pas gardée et aucun agent ne la reçoit. Les limites de ta version restent les mêmes.
+2. Installe au moins une IA et connecte-toi : Claude Code, Codex, Gemini CLI ou OpenCode (qui sait aussi se servir de Grok). L'application utilise ton propre compte et ses limites.
+3. Clique « Installer le plugin », puis ferme et rouvre Studio. Accepte la connexion à 127.0.0.1. **Après une mise à jour de l'application, refais cette étape** : le plugin change aussi.
+
+## Les sections
+- **Agents** : ton IA cherche d'abord dans le vault, puis te montre un plan. Décoche une étape, change le plan, ou clique « Construire ». Un petit changement se fait sans attendre. Les deux se coupent dans Réglages.
+  Un ou plusieurs agents en même temps (six au plus), chacun avec son rôle et son IA. Tape `/` pour tes macros, ou clique sur le micro pour dicter. Une équipe se garde et se relance ailleurs.
+- **Vault** : les titres de tes notes. Choisis-en pour les donner à Claude.
+- **Assets** : modèles 3D, écrans cliquables sur cinq appareils, images, sons, GIF. « Ajouter un asset » ouvre la création, la boutique Roblox, ta banque et tes fichiers. Rien n'entre dans Studio sans ton accord.
+- **Carte** : les systèmes du jeu, lus dans le code.
+- **Test** : le jeu tourne dans Studio et l'application dit ce qui est réussi ou raté. Elle peut faire corriger Claude toute seule, trois fois au plus.
+  Ton agent peut aussi jouer lui-même : il marche, clique, vérifie, et garde des scénarios que tu rejoues d'un clic.
+- **Publier** : envoie ta place à Roblox, garde l'historique et l'annonce sur Discord. Toujours en deux clics, jamais par un agent.
+- **Équipe** : le projet dans un dossier OneDrive, Google Drive ou Dropbox. Il est sauvegardé en ligne et vous travaillez à plusieurs.
+- **Stats** : joueurs, Robux, temps de jeu, retours, avis, et des conseils quand un chiffre les justifie.
+- **Notes, Versions, Réglages** : en haut à droite. Les 50 dernières versions se retrouvent. `Ctrl+K` va partout.
+
+La première fois, le bouton de test relie le projet à la place ouverte dans Studio. Ensuite, le code part seul à chaque travail fini. Garde une copie de ta place avant.
+
+## Blender
+Facultatif. Installe [Blender](https://www.blender.org/download/) (3.6 ou plus), l'application le trouve. Elle le lance toujours en arrière-plan (`blender -b`) : aucune fenêtre ne s'ouvre. Les scripts de ton IA ne peuvent faire que des formes et des couleurs, pas lire tes fichiers ni aller sur Internet. Pour entrer dans Studio, un modèle Blender passe d'abord par Roblox : il faut ta clé Roblox. Pas encore de textures ni de gestes animés.
+
+## Langue
+Français ou anglais : dans Réglages, ou sur l'écran de connexion. Tes agents répondent dans la même langue.
+
+## Ce qui demande quelque chose à toi
+Tout est facultatif, dans Réglages. Les clés sont chiffrées sur ton ordinateur et aucun agent ne les voit.
+| Pour | Il faut |
+|---|---|
+| Publier, mettre en ligne images et sons | une clé Roblox Open Cloud (droits : assets en lecture et écriture, places en écriture) et ton numéro de joueur ou de groupe |
+| Voir tes chiffres | la même clé, avec en plus « universe-analytics » en lecture |
+| Images peintes | une clé Gemini, payée à Google |
+| Sons et musiques réalistes | une clé ElevenLabs, payée à ElevenLabs |
+| Annoncer sur Discord | l'adresse d'un webhook de ton salon |
+| Dicter | un téléchargement de 208 Mo, une seule fois. Ta voix reste sur ton ordinateur |
+
+Sans clé, ton agent dessine quand même des icônes et compose des sons.
+
+## Tes fichiers
+Chaque projet est un dossier dans `Documents/TON 618/Jeux` : `src` (code), `modeles` (3D), `blender` et `maillages` (Blender), `interfaces` (écrans), `images`, `sons`, `boutique`, `essais` (scénarios), `notes`, `apercus` (GIF).
+Le plugin ne remplace que ce que l'application a posé. Un objet à toi du même nom reste intact.
+
+## Mises à jour
+L'application cherche ici ses nouvelles versions. Elle les télécharge en silence, les vérifie, et ne les installe que quand tu cliques.
+
+Sans lien avec Roblox, Anthropic, OpenAI, Google ou Blender.
