@@ -6,6 +6,7 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
 
 ## Open
 - **Windows, installer**: [download the latest version](https://github.com/warpl/ton618-app/releases/latest), then open `TON618-Installateur-….exe`. No administrator rights needed. Your projects stay if you uninstall.
+- **Linux**: `TON618-Linux-….AppImage` works on most distributions (`chmod +x`, then open it) and updates itself. On Ubuntu and Debian, take the `.deb` instead. The app works with [RuStudio](https://github.com/rustudio-org/rustudio) (a native Studio, no Wine) and with Roblox Studio in [Vinegar](https://vinegarhq.org): open it once before you install the plugin. RuStudio cannot run a test with several players yet.
 - The app is not signed yet, so Windows may show “Windows protected your PC” (More info, then Run anyway).
 
 ## Link
@@ -13,12 +14,14 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
    - A key works in one place only. If it is already in Obsidian, use **Reset key** on Discord and paste the new one here.
    - The key you paste is not kept, and no agent gets it.
 2. Install at least one AI and sign in: Claude Code, Codex, Gemini CLI or OpenCode. The app uses your own account and its limits.
-3. Click “Install the plugin”, then close and reopen Studio. Accept the connection to 127.0.0.1. **Do this step again after each app update.**
+3. Click “Install the plugin”, then close and reopen Studio. Accept the connection to 127.0.0.1. After an app update, just restart Studio.
 
 ## The tabs
-- **Agents**: your AI searches the vault first, then shows a plan. Untick a step, change the plan, or click “Build”. A small change is done right away. You can turn both off in Settings.
+- **Autopilot** (on by default, under the home bar and in Agents): you write one request and your AI does everything. It searches the vault, builds, calls up to three helpers, puts it all in the open place, plays the game, reads the errors, fixes and tries again. Agents talk to each other, and a file has one author at a time. “Stop everything” stops it all. It never publishes your game. Images, sounds and Blender models need your Roblox key in Settings. A team uses your subscription faster.
+- **Images in the chat**: an agent can show you an image from the project or what it sees in Studio. Click it to make it bigger.
+- **Agents**, with autopilot off: your AI searches the vault first, then shows a plan. Untick a step, change the plan, or click “Build”. A small change is done right away. You can turn both off in Settings.
 - **Vault**: your note titles. Pick some to give to Claude.
-- **Assets**: 3D models, Blender models, screens, images, sounds, GIFs. Nothing goes into Studio without your OK.
+- **Assets**: 3D models, Blender models, screens, images, sounds, GIFs. With autopilot off, nothing goes into Studio without your OK.
 - **Map**: the systems of your game, read from the code.
 - **Test**: the game runs in Studio and the app says what passed or failed. Your agent can play too.
 - **Publish**: sends your place to Roblox. Always your click, never an agent’s.

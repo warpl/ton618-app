@@ -6,6 +6,7 @@ Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'applica
 
 ## Ouvrir
 - **Windows, installateur** : [télécharge la dernière version](https://github.com/warpl/ton618-app/releases/latest), puis ouvre `TON618-Installateur-….exe`. Il ne demande pas les droits d'administrateur et garde tes projets si tu désinstalles.
+- **Linux** : `TON618-Linux-….AppImage` marche sur la plupart des distributions (`chmod +x`, puis ouvre-la) et se met à jour toute seule. Sur Ubuntu et Debian, prends plutôt le `.deb`. L'application marche avec [RuStudio](https://github.com/rustudio-org/rustudio) (un Studio natif, sans Wine) et avec Roblox Studio dans [Vinegar](https://vinegarhq.org) : ouvre-le une fois avant d'installer le plugin. RuStudio ne sait pas encore lancer un test à plusieurs joueurs.
 - L'application n'est pas encore signée : Windows peut afficher « Windows a protégé votre ordinateur » (Informations complémentaires, puis Exécuter quand même).
 
 ## Relier
@@ -13,13 +14,15 @@ Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'applica
    - Une clé ne sert qu'à un endroit. Si elle est déjà dans Obsidian, fais **Reset key** sur Discord et colle la nouvelle ici ; ou clique « Je l'ai déjà dans Obsidian ».
    - La clé collée n'est pas gardée et aucun agent ne la reçoit. Les limites de ta version restent les mêmes.
 2. Installe au moins une IA et connecte-toi : Claude Code, Codex, Gemini CLI ou OpenCode (qui sait aussi se servir de Grok). L'application utilise ton propre compte et ses limites.
-3. Clique « Installer le plugin », puis ferme et rouvre Studio. Accepte la connexion à 127.0.0.1. **Après une mise à jour de l'application, refais cette étape** : le plugin change aussi.
+3. Clique « Installer le plugin », puis ferme et rouvre Studio. Accepte la connexion à 127.0.0.1. Après une mise à jour de l'application, redémarre juste Studio.
 
 ## Les sections
-- **Agents** : ton IA cherche d'abord dans le vault, puis te montre un plan. Décoche une étape, change le plan, ou clique « Construire ». Un petit changement se fait sans attendre. Les deux se coupent dans Réglages.
+- **Pilote automatique** (allumé au départ, sous la barre de l'accueil et dans Agents) : tu écris une demande et ton IA fait tout. Elle cherche dans le vault, construit, crée jusqu'à trois aides, met tout dans la place ouverte, joue au jeu, lit les erreurs, corrige et recommence. Les agents se parlent, et un fichier n'a qu'un seul auteur à la fois. « Tout arrêter » coupe tout. Il ne publie jamais ton jeu. Images, sons et modèles Blender ont besoin de ta clé Roblox dans Réglages. Une équipe utilise plus vite ton abonnement.
+- **Images dans la discussion** : un agent peut te montrer une image du projet ou ce qu'il voit dans Studio. Clique dessus pour l'agrandir.
+- **Agents**, sans le pilote automatique : ton IA cherche d'abord dans le vault, puis te montre un plan. Décoche une étape, change le plan, ou clique « Construire ». Un petit changement se fait sans attendre. Les deux se coupent dans Réglages.
   Un ou plusieurs agents en même temps (six au plus), chacun avec son rôle et son IA. Tape `/` pour tes macros, ou clique sur le micro pour dicter. Une équipe se garde et se relance ailleurs.
 - **Vault** : les titres de tes notes. Choisis-en pour les donner à Claude.
-- **Assets** : modèles 3D, écrans cliquables sur cinq appareils, images, sons, GIF. « Ajouter un asset » ouvre la création, la boutique Roblox, ta banque et tes fichiers. Rien n'entre dans Studio sans ton accord.
+- **Assets** : modèles 3D, écrans cliquables sur cinq appareils, images, sons, GIF. « Ajouter un asset » ouvre la création, la boutique Roblox, ta banque et tes fichiers. Sans le pilote automatique, rien n'entre dans Studio sans ton accord.
 - **Carte** : les systèmes du jeu, lus dans le code.
 - **Test** : le jeu tourne dans Studio et l'application dit ce qui est réussi ou raté. Elle peut faire corriger Claude toute seule, trois fois au plus.
   Ton agent peut aussi jouer lui-même : il marche, clique, vérifie, et garde des scénarios que tu rejoues d'un clic.
