@@ -19,7 +19,9 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
 ## The tabs
 - **Autopilot** (on by default, under the home bar and in Agents): you write one request and your AI does everything. It searches the vault, builds, calls up to three helpers, puts it all in the open place, plays the game, reads the errors, fixes and tries again. Agents talk to each other, and a file has one author at a time. “Stop everything” stops it all. It never publishes your game. Images, sounds and Blender models need your Roblox key in Settings. A team uses your subscription faster.
 - **Images in the chat**: an agent can show you an image from the project or what it sees in Studio. Click it to see it full screen, zoom and move to the next one.
-- **Permissions**: when Claude needs your OK, a card shows the full command or file. Choose Allow, Refuse or Always. “Always” covers only that exact action, and Settings can forget it. With no answer for an hour, it is refused. Codex, Gemini and OpenCode cannot ask: they stay blocked.
+- **Permissions**: when Claude needs your OK, a card shows the full command or file. Choose Allow, Refuse or Always. “Always” covers only that exact action, and Settings can forget it. With no answer for an hour, it is refused. Codex, Gemini and OpenCode cannot ask: they stay blocked. “Auto-allow”, off at first, stops the questions: Claude then runs commands and changes files without asking, so keep a copy of what matters.
+- **Write while it works**: your message waits in a queue and leaves when your AI has finished. “Send now” (or `Ctrl+Enter`) interrupts it: it reads your message first, then goes on.
+- **Your images**: pick several at once, paste them with `Ctrl+V` or drop them in the chat. Ten per message.
 - **Agents**, with autopilot off: your AI searches the vault first, then shows a plan. Untick a step, change the plan, or click “Build”. A small change is done right away. You can turn both off in Settings.
 - **Vault**: your note titles. Pick some to give to Claude.
 - **Assets**: 3D models, Blender models, screens, images, sounds, GIFs. With autopilot off, nothing goes into Studio without your OK.
