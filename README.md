@@ -31,7 +31,13 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
 Keep a copy of your place before the first test.
 
 ## Blender
-Optional. Install [Blender](https://www.blender.org/download/) (3.6 or newer) and the app finds it. It always runs in the background (`blender -b`): no window ever opens. Your AI’s scripts can only make shapes and colors. To enter Studio, a Blender model goes through Roblox first, so you need your Roblox key. No textures or animated moves yet.
+Optional. Install [Blender](https://www.blender.org/download/) (3.6 or newer) and the app finds it. It always runs in the background (`blender -b`): no window ever opens. Your AI’s scripts can only make shapes and colors. To enter Studio, a Blender model goes through Roblox first, so you need your Roblox key.
+
+## Animation, textures, shop, videos, meter
+- Blender bosses and creatures can be animated (idle, walk, attack): you see it in Assets, and they arrive in Studio with joints. Models can use Studio's textures (wood, slate, lava…), visible in Studio only.
+- **Shop** (in Publish): your AI proposes a game pass or product with its price. You create it on Roblox in two clicks; the Open Cloud key needs `game-pass:write` and `developer-product:write`.
+- **Vertical video** (in Assets): 8 seconds of your model turning, ready for TikTok.
+- **Meter** (in Agents): tokens used today on this game, when the AI reports them (Claude).
 
 ## What needs something from you
 All optional, in Settings. Keys are encrypted on your computer and no agent sees them.

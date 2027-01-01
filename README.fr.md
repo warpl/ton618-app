@@ -34,7 +34,12 @@ Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'applica
 La première fois, le bouton de test relie le projet à la place ouverte dans Studio. Ensuite, le code part seul à chaque travail fini. Garde une copie de ta place avant.
 
 ## Blender
-Facultatif. Installe [Blender](https://www.blender.org/download/) (3.6 ou plus), l'application le trouve. Elle le lance toujours en arrière-plan (`blender -b`) : aucune fenêtre ne s'ouvre. Les scripts de ton IA ne peuvent faire que des formes et des couleurs, pas lire tes fichiers ni aller sur Internet. Pour entrer dans Studio, un modèle Blender passe d'abord par Roblox : il faut ta clé Roblox. Pas encore de textures ni de gestes animés.
+Facultatif. Installe [Blender](https://www.blender.org/download/) (3.6 ou plus), l'application le trouve. Elle le lance toujours en arrière-plan (`blender -b`) : aucune fenêtre ne s'ouvre. Les scripts de ton IA ne peuvent faire que des formes et des couleurs, pas lire tes fichiers ni aller sur Internet. Pour entrer dans Studio, un modèle Blender passe d'abord par Roblox : il faut ta clé Roblox. Les boss et les créatures peuvent être animés (repos, marche, attaque), et les modèles peuvent prendre les textures de Studio (bois, ardoise, lave…), visibles seulement dans Studio.
+
+## Boutique, vidéos, compteur
+- **Boutique** (dans Publier) : ton IA propose un pass ou un produit avec son prix. Tu le crées chez Roblox en deux clics ; sa clé Open Cloud a besoin de « game-pass:write » et « developer-product:write ».
+- **Vidéo verticale** (dans Assets) : 8 secondes de ton modèle qui tourne, prêtes pour TikTok.
+- **Compteur** (dans Agents) : les jetons utilisés aujourd’hui sur ce jeu, quand l’IA les dit (Claude).
 
 ## Langue
 Français ou anglais : dans Réglages, ou sur l'écran de connexion. Tes agents répondent dans la même langue.
