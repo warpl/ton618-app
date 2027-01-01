@@ -22,7 +22,7 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
 - **Agents**, with autopilot off: your AI searches the vault first, then shows a plan. Untick a step, change the plan, or click “Build”. A small change is done right away. You can turn both off in Settings.
 - **Vault**: your note titles. Pick some to give to Claude.
 - **Assets**: 3D models, Blender models, screens, images, sounds, GIFs. With autopilot off, nothing goes into Studio without your OK.
-- **Map**: the systems of your game, read from the code.
+- **Map**: the systems of your game, read from the code. Drag to move, scroll to zoom, click a family to get closer, click a card to open its code.
 - **Test**: the game runs in Studio and the app says what passed or failed. Your agent can play too.
 - **Publish**: sends your place to Roblox. Always your click, never an agent’s.
 - **Stats**: players, Robux, play time, returns, ratings, and advice when a number shows it.

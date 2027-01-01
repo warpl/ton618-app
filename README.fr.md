@@ -23,7 +23,7 @@ Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'applica
   Un ou plusieurs agents en même temps (six au plus), chacun avec son rôle et son IA. Tape `/` pour tes macros, ou clique sur le micro pour dicter. Une équipe se garde et se relance ailleurs.
 - **Vault** : les titres de tes notes. Choisis-en pour les donner à Claude.
 - **Assets** : modèles 3D, écrans cliquables sur cinq appareils, images, sons, GIF. « Ajouter un asset » ouvre la création, la boutique Roblox, ta banque et tes fichiers. Sans le pilote automatique, rien n'entre dans Studio sans ton accord.
-- **Carte** : les systèmes du jeu, lus dans le code.
+- **Carte** : les systèmes du jeu, lus dans le code. Glisse pour bouger, molette pour zoomer, clic sur une famille pour t'en approcher, clic sur une fiche pour ouvrir son code.
 - **Test** : le jeu tourne dans Studio et l'application dit ce qui est réussi ou raté. Elle peut faire corriger Claude toute seule, trois fois au plus.
   Ton agent peut aussi jouer lui-même : il marche, clique, vérifie, et garde des scénarios que tu rejoues d'un clic.
 - **Publier** : envoie ta place à Roblox, garde l'historique et l'annonce sur Discord. Toujours en deux clics, jamais par un agent.
