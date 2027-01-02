@@ -37,7 +37,8 @@ Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'applica
 - **Équipe** : le projet dans un dossier OneDrive, Google Drive ou Dropbox. Il est sauvegardé en ligne et vous travaillez à plusieurs.
 - **Stats** : joueurs, Robux, temps de jeu, retours, avis, et des conseils quand un chiffre les justifie.
 - **Notes, Versions, Réglages** : en haut à droite. Les 50 dernières versions se retrouvent. `Ctrl+K` va partout.
-- **L'ouverture** : le trou noir s'allume au démarrage. Un clic ou une touche la passe, et Réglages peut la couper.
+- **L'interface** : des panneaux en verre liquide noir qui réagissent à ta souris, avec le menu dans un dock en bas.
+- **L'ouverture** : tu traverses la galaxie au démarrage. Un clic ou une touche la passe, et Réglages peut la couper.
 
 La première fois, le bouton de test relie le projet à la place ouverte dans Studio. Ensuite, le code part seul à chaque travail fini. Garde une copie de ta place avant.
 
