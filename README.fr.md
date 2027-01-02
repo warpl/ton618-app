@@ -10,9 +10,11 @@ Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'applica
 - L'application n'est pas encore signée : Windows peut afficher « Windows a protégé votre ordinateur » (Informations complémentaires, puis Exécuter quand même).
 
 ## Relier
-1. Colle ta clé TON 618 et clique « Ouvrir ». Le vault se télécharge, s'ouvre et se relie tout seul. Obsidian n'est pas nécessaire, mais il faut [Python 3](https://www.python.org/downloads/) : ton IA s'en sert pour lire le vault.
-   - Une clé ne sert qu'à un endroit. Si elle est déjà dans Obsidian, fais **Reset key** sur Discord et colle la nouvelle ici ; ou clique « Je l'ai déjà dans Obsidian ».
-   - La clé collée n'est pas gardée et aucun agent ne la reçoit. Les limites de ta version restent les mêmes.
+1. Colle ta clé **TON 618 App** et clique « Ouvrir ». Les 450 312 notes se téléchargent, s'ouvrent et se relient toutes seules. Obsidian n'est pas nécessaire, mais il faut [Python 3](https://www.python.org/downloads/) : ton IA s'en sert pour lire les notes.
+   - La clé commence par `TON618-APP-`. Sur Discord, presse **TON 618 App** ou tape `/myapp`.
+   - Ce n'est pas la clé du vault. La clé du vault ouvre Obsidian, la clé App ouvre l'application.
+   - Elle marche sur un seul ordinateur. Pour changer, presse **Reset key** sur Discord.
+   - La clé collée n'est pas gardée et aucun agent ne la reçoit.
 2. Installe au moins une IA et connecte-toi : Claude Code, Codex, Gemini CLI ou OpenCode (qui sait aussi se servir de Grok). L'application utilise ton propre compte et ses limites.
 3. Clique « Installer le plugin », puis ferme et rouvre Studio. Accepte la connexion à 127.0.0.1. Après une mise à jour de l'application, redémarre juste Studio.
 

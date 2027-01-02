@@ -10,8 +10,10 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
 - The app is not signed yet, so Windows may show “Windows protected your PC” (More info, then Run anyway).
 
 ## Link
-1. Paste your TON 618 key and click “Open”. The vault downloads, opens and links on its own. No Obsidian needed, but you need [Python 3](https://www.python.org/downloads/).
-   - A key works in one place only. If it is already in Obsidian, use **Reset key** on Discord and paste the new one here.
+1. Paste your **TON 618 App** key and click “Open”. All 450,312 notes download, open and link on their own. No Obsidian needed, but you need [Python 3](https://www.python.org/downloads/): your AI uses it to read the notes.
+   - The key starts with `TON618-APP-`. On Discord, press **TON 618 App** or type `/myapp`.
+   - It is not the vault key. The vault key opens Obsidian, the App key opens the app.
+   - It works on one computer. To change, press **Reset key** on Discord.
    - The key you paste is not kept, and no agent gets it.
 2. Install at least one AI and sign in: Claude Code, Codex, Gemini CLI or OpenCode. The app uses your own account and its limits.
 3. Click “Install the plugin”, then close and reopen Studio. Accept the connection to 127.0.0.1. After an app update, just restart Studio.
