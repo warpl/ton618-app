@@ -34,6 +34,7 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
 - **Publish**: sends your place to Roblox. Always your click, never an agent’s.
 - **Stats**: players, Robux, play time, returns, ratings, and advice when a number shows it.
 - **Notes, Versions, Team, Settings**: top right. `Ctrl+K` goes anywhere.
+- **The opening**: the black hole lights up when the app starts. One click or key skips it, and Settings can turn it off.
 
 Keep a copy of your place before the first test.
 
