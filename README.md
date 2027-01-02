@@ -22,6 +22,10 @@ Describe an idea. Your AI builds the Roblox game with your vault, then the app p
 - **Permissions**: when Claude needs your OK, a card shows the full command or file. Choose Allow, Refuse or Always. “Always” covers only that exact action, and Settings can forget it. With no answer for an hour, it is refused. Codex, Gemini and OpenCode cannot ask: they stay blocked. “Auto-allow”, off at first, stops the questions: Claude then runs commands and changes files without asking, so keep a copy of what matters.
 - **Write while it works**: your message waits in a queue and leaves when your AI has finished. “Send now” (or `Ctrl+Enter`) interrupts it: it reads your message first, then goes on.
 - **Your images**: pick several at once, paste them with `Ctrl+V` or drop them in the chat. Ten per message.
+- **Undo**: “Undo these changes” under a reply puts the whole game back as it was before it. “Redo” brings it back.
+- **Sound effects**: your agents make them with Quasar, inside the app. Listen to them in Assets. Putting them online needs your Roblox key.
+- **Find it again**: `Ctrl+K` searches your projects and all your chats. Pin a project to keep it first. `Ctrl+1` to `Ctrl+6` open an agent.
+- **Your Claude limit** shows at the top after the first reply, with a Claude subscription.
 - **Agents**, with autopilot off: your AI searches the vault first, then shows a plan. Untick a step, change the plan, or click “Build”. A small change is done right away. You can turn both off in Settings.
 - **Vault**: your note titles. Pick some to give to Claude.
 - **Assets**: 3D models, Blender models, screens, images, sounds, GIFs. With autopilot off, nothing goes into Studio without your OK.

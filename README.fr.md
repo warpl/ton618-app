@@ -22,6 +22,10 @@ Décris une idée. Ton IA construit le jeu Roblox avec ton vault, puis l'applica
 - **Permissions** : quand Claude a besoin de ton accord, une carte montre la commande ou le fichier en entier. Choisis Autoriser, Refuser ou Toujours. « Toujours » ne couvre que cette action exacte, et Réglages peut l'oublier. Sans réponse pendant une heure, c'est refusé. Codex, Gemini et OpenCode ne peuvent pas demander : ils restent bloqués. « Tout autoriser », éteint au départ, arrête les questions : Claude lance alors ses commandes et change des fichiers sans demander, donc garde une copie de ce qui compte.
 - **Écrire pendant qu'il travaille** : ton message attend dans une file et part quand ton IA a fini. « Envoyer maintenant » (ou `Ctrl+Entrée`) l'interrompt : elle lit ton message d'abord, puis continue.
 - **Tes images** : choisis-en plusieurs à la fois, colle-les avec `Ctrl+V` ou glisse-les dans la discussion. Dix par message.
+- **Annuler** : « Annuler ces changements » sous une réponse remet tout le jeu comme avant elle. « Rétablir » le ramène.
+- **Bruitages** : tes agents les font avec Quasar, dans l'app. Écoute-les dans Assets. Les mettre en ligne demande ta clé Roblox.
+- **Retrouver** : `Ctrl+K` cherche dans tes projets et toutes tes discussions. Épingle un projet pour le garder en premier. `Ctrl+1` à `Ctrl+6` ouvrent un agent.
+- **Ta limite Claude** s'affiche en haut après la première réponse, avec un abonnement Claude.
 - **Agents**, sans le pilote automatique : ton IA cherche d'abord dans le vault, puis te montre un plan. Décoche une étape, change le plan, ou clique « Construire ». Un petit changement se fait sans attendre. Les deux se coupent dans Réglages.
   Un ou plusieurs agents en même temps (six au plus), chacun avec son rôle et son IA. Tape `/` pour tes macros, ou clique sur le micro pour dicter. Une équipe se garde et se relance ailleurs.
 - **Vault** : les titres de tes notes. Choisis-en pour les donner à Claude.
